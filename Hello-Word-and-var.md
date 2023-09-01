@@ -11,13 +11,13 @@ Para criar e exibir o comando "Hello word " em kotlin é necessário um processo
 
 * Para exibir a mensagem desejada a duas possibilidades _println_ e o _print _,cuja única diferença é que o _print _ não insere uma nova linha no final da saída enquanto _println_  sim. as seguir mostraremos a sintaxes dos dois código:
 
-### println
+### Println
 
 `fun main() {`
   `println("Hello World! ")} `
 
 
-### print
+### Print
 
 `fun main() {`
   `println("Hello World! ")} `
