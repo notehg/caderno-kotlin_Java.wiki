@@ -6,5 +6,4 @@ Para criar e exibir o comando "Hello word " em kotlin é necessário um processo
 2.Após a criação do arquivo é necessário abrir a tag _fun main_ ,onde constara o código a ser executado : 
 
 
-
-`  `fun main(){}``
+`fun main(){}`
