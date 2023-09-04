@@ -1,3 +1,15 @@
+# O que é kotlin?
+
+
+O Kotlin foi desenvolvido pela [JetBrains](https://www.jetbrains.com/pt-br/). Essa linguagem de programação surgiu com a proposta de ser simples, concisa, intuitiva e rápida para fazer, principalmente, aplicativos para o sistema operacional Android.
+
+Devido à sua performance, o Kotlin foi rapidamente aceito pela comunidade de programadores e recebeu notoriedade das empresas. Pode-se dizer que a popularização do Kotlin cresceu nos últimos cinco anos, já que em 2017 o Google a apresentou como uma linguagem oficial para fazer o desenvolvimento de aplicações Android.
+
+Apesar de ser utilizada especialmente no desenvolvimento de aplicativos, a linguagem também pode ser usada de outras maneiras.
+
+“Kotlin é uma linguagem de programação multiuso. A gente consegue utilizá-la na programação back-end (recursos e estruturas que garantem a realização de ações em um site, por exemplo), front-end (parte visual de um site) mas é no desenvolvimento mobile, especialmente Android, que ela se destaca. Várias empresas que estão no mercado utilizam Kotlin e ser multiuso é uma grande vantagem dele”, explica Tomaz.
+
+
 # Hello Word 
 
 Para criar e exibir o comando "Hello word " em kotlin é necessário um processo dividido em alguma etapas:
