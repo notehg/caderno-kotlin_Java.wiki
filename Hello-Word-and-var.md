@@ -1,7 +1,7 @@
 # O que é kotlin?
 
 
-O Kotlin foi desenvolvido pela [JetBrains](https://www.jetbrains.com/pt-br/). Essa linguagem de programação surgiu com a proposta de ser simples, concisa, intuitiva e rápida para fazer, principalmente, aplicativos para o sistema operacional Android.
+O Kotlin foi desenvolvido pela JetBrains. Essa linguagem de programação surgiu com a proposta de ser simples, concisa, intuitiva e rápida para fazer, principalmente, aplicativos para o sistema operacional Android.
 
 Devido à sua performance, o Kotlin foi rapidamente aceito pela comunidade de programadores e recebeu notoriedade das empresas. Pode-se dizer que a popularização do Kotlin cresceu nos últimos cinco anos, já que em 2017 o Google a apresentou como uma linguagem oficial para fazer o desenvolvimento de aplicações Android.
 
