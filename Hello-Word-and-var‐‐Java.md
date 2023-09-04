@@ -146,4 +146,4 @@ para o nosso projeto usaremos uma variável do tipo string ,como mostrado a segu
 `}`
 
 
-código completo disponível em: https://github.com/notehg/caderno-kotlin_Java/blob/main/Helloword.kt
+código completo disponível em: https://github.com/notehg/caderno-kotlin_Java/blob/main/Main.java
