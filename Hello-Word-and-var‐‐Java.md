@@ -60,84 +60,90 @@ Para criar e exibir o comando "Hello word " em Java é necessário um processo d
 * Agora para criar variáveis é necessário criar uma variável que tenha um tipo especifico para armazenar o valor. Seus principais exemplos são:
 
 
-* > String- armazena texto, como "Olá". Os valores da string estão entre aspas duplas
-* > int- armazena inteiros (números inteiros), sem decimais, como 123 ou -123
-* > float- armazena números de ponto flutuante, com decimais, como 19,99 ou -19,99
-* > char- armazena caracteres únicos, como 'a' ou 'B'. Os valores de caracteres estão entre aspas simples
-* > boolean- armazena valores com dois estados: verdadeiro ou falso 
+> **String**- armazena texto, como "Olá". Os valores da string estão entre aspas duplas;
+> **int**- armazena inteiros (números inteiros), sem decimais, como 123 ou -123;
+> **float**- armazena números de ponto flutuante, com decimais, como 19,99 ou -19,99;
+> **char**- armazena caracteres únicos, como 'a' ou 'B'. Os valores de caracteres estão entre aspas simples;
+> **boolean**- armazena valores com dois estados: verdadeiro ou falso ;
 
- como mostrado a seguir:
+para o nosso projeto usaremos uma variável do tipo string ,como mostrado a seguir:
 
-`fun main(){`
-
-
-
-
-`  var  oi = "oi, amigo"}`
-
-* Para exibir a valor salvo na variável basta usar um _println_ e o _print_, da seguinte forma:
-
-### Println
-
-`fun main() {`
+`public class Main {`
 
 
 
- 
-`  var  oi = "oi, amigo"}`
+
+` public static void main(String[] args) {`
 
 
 
-  `println(oi)} `
 
 
-### Print
-
-`fun main() {`
+` String ola= "Hello word";`
 
 
 
- 
-`  var  oi = "oi, amigo"}`
+`  }`
+`}`
+
+* Para exibir a valor salvo na variável basta usar um _println_, da seguinte forma:
 
 
 
-  `println(oi)} `
+`public class Main {`
 
 
 
-## comentário em kotlin
 
-* Para fazer um comentário em kotli basta colocar três barras antes do texto, como visto a seguir:
-
- fun main(){
-
-
- 
-`  var  oi = "oi, amigo"}`
+` public static void main(String[] args) {`
 
 
 
- `println(oi)`
 
 
-   
+` String ola= "Hello word";`
+
+
+
+`System.out.println(ola);`
+
+
+
+
+`  }`
+`}`
+
+
+
+## comentário em java
+
+* Para fazer um comentário em java basta colocar três barras antes do texto, como visto a seguir:
+
+ `public class Main {`
+
+
+
+
+` public static void main(String[] args) {`
+
+
+
+
+
+` String ola= "Hello word";`
+
+
  ` ///mensgen de oi`
 
 
- 
-`  println(oi);`
 
-
- 
-`  ///println escreve em linhas diferentes`
+`System.out.println(ola);`
 
 
 
-  `println("Vamos programar em kotlin");`
 
-
- 
+`  }`
+`}`
 
 
 código completo disponível em: https://github.com/notehg/caderno-kotlin_Java/blob/main/Helloword.kt
